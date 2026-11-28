@@ -9,9 +9,9 @@
 		"refresh": "node --experimental-strip-types scripts/refresh-freebuff-snapshot.ts"
 	},
 	"devDependencies": {
-		"@earendil-works/pi-ai": "^1.5.2",
-		"@earendil-works/pi-coding-agent": "^1.5.2",
-		"@types/node": "^26.6.6",
+		"@earendil-works/pi-ai": "^1.6.0",
+		"@earendil-works/pi-coding-agent": "^1.6.0",
+		"@types/node": "^26.6.10",
 		"typescript": "^7.0.2"
 	},
 	"pi": {
